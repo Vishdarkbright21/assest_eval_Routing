@@ -1,0 +1,10 @@
+from django.urls import path
+
+from .views import AnalyzeView, GeocodeView, HealthView, HeatmapView
+
+urlpatterns = [
+    path("health", HealthView.as_view(), name="health"),
+    path("geocode", GeocodeView.as_view(), name="geocode"),
+    path("analyze", AnalyzeView.as_view(), name="analyze"),
+    path("analysis/<str:analysis_id>/heatmap", HeatmapView.as_view(), name="heatmap"),
+]
