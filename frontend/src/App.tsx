@@ -1,5 +1,4 @@
 import { useCallback, useRef } from "react";
-import { CloudLightning } from "lucide-react";
 import { CheckpointTable } from "@/components/CheckpointTable";
 import { HeatmapControls } from "@/components/HeatmapControls";
 import { MapView } from "@/components/MapView";
@@ -47,11 +46,7 @@ export function App() {
     <div className="h-screen w-screen flex flex-col overflow-hidden bg-slate-50">
       <header className="h-12 px-4 bg-white border-b border-slate-200 flex items-center justify-between shrink-0">
         <div className="flex items-center gap-2">
-          <CloudLightning className="w-5 h-5 text-blue-600" />
-          <span className="font-bold text-slate-900 tracking-tight">evaluation_route_assestment</span>
-          <span className="text-xs text-slate-500 hidden sm:inline">
-            Weather-Aware Truck Routing
-          </span>
+          <span className="font-semibold text-slate-900">Truck Route Planner</span>
         </div>
       </header>
 
