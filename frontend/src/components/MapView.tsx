@@ -154,7 +154,7 @@ export function MapView({
         ref={mapRef}
         mapboxAccessToken={MAPBOX_TOKEN}
         initialViewState={{ longitude: -98.5, latitude: 39.8, zoom: 3.8 }}
-        mapStyle="mapbox://styles/mapbox/light-v11"
+        mapStyle="mapbox://styles/mapbox/streets-v12"
         interactiveLayerIds={[
           "checkpoints-circle",
           ...routes.map((r) => `route-casing-${r.id}`),
